@@ -11,3 +11,9 @@ Tabs.init({
     headerID: `second-tab-header`,
     bodyID: `second-tab-body`,
 });
+
+Tabs.init({
+    parentID: `third-tab`,
+    headerID: `third-tab-header`,
+    bodyID: `third-tab-body`,
+});
