@@ -5,3 +5,9 @@ Tabs.init({
     headerID: `first-tab-header`,
     bodyID: `first-tab-body`,
 });
+
+Tabs.init({
+    parentID: `second-tab`,
+    headerID: `second-tab-header`,
+    bodyID: `second-tab-body`,
+});
